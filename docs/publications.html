@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Publications — Andrey Pupasov-Maksimov</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">A. Pupasov-Maksimov<span> · UFJF</span></a>
+    <nav>
+      <a href="index.html">About</a>
+      <a href="publications.html" class="active">Publications</a>
+      <a href="teaching.html">Teaching</a>
+      <a href="index.html#contact">Contact</a>
+      <a href="pt/publicacoes.html" class="lang" title="Português">PT</a>
+    </nav>
+  </div>
+</header>
+
+<section style="border-top:0; padding-top:56px">
+  <div class="wrap">
+    <div class="eyebrow">Publications</div>
+    <h2>All publications</h2>
+    <p class="lead">Journal articles, reviews and preprints. For citation metrics see
+      <a href="https://scholar.google.com/citations?user=hTKlR7EAAAAJ&hl=en">Google Scholar</a>.</p>
+    <div class="filters" id="filters"></div>
+    <div id="pub-list"></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Andrey M. Pupasov-Maksimov</span>
+    <span>Last updated: November 2026</span>
+  </div>
+</footer>
+
+<script src="publications.js"></script>
+<script>renderAll(document.getElementById("pub-list"), document.getElementById("filters"));</script>
+</body>
+</html>
